@@ -1,4 +1,4 @@
-package com.scaler.emailservice;
+package com.examples.emailservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

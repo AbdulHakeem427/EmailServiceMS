@@ -1,4 +1,4 @@
-package com.scaler.emailservice.dtos;
+package com.example.emailservice.dtos;
 
 import lombok.Getter;
 import lombok.Setter;

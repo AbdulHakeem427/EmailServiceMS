@@ -1,9 +1,9 @@
-package com.scaler.emailservice.consumers;
+package com.example.emailservice.consumers;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.scaler.emailservice.dtos.SignUpEventDTO;
-import com.scaler.emailservice.utils.EmailUtil;
+import com.example.emailservice.dtos.SignUpEventDTO;
+import com.example.emailservice.utils.EmailUtil;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
 

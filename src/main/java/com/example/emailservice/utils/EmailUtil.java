@@ -1,4 +1,4 @@
-package com.scaler.emailservice.utils;
+package com.example.emailservice.utils;
 
 import javax.activation.DataHandler;
 import javax.activation.DataSource;
